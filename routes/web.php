@@ -55,9 +55,9 @@ Route::post('/envoi_contact', [ContactController::class, 'store'])->name('contac
 Route::get('/ames_administration', [ViewController::class, 'administration'] )->middleware(['auth', 'verified'])->name('administration');
 
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+// Route::get('/dashboard', function () {
+//     return view('dashboard');
+// })->middleware(['auth', 'verified'])->name('dashboard');
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
